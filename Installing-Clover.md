@@ -4,11 +4,11 @@ If you have a OS X compatible USB wifi stick, now is a good time to install the 
 I am using an RTL8129SU chipset USB stick which works great.
 Also the Toshiba Dynadock U3 (DisplayLink) USB3 gigabit ethernet works after installing the DisplayLink drivers.
 
-   1. Start "Disk Utility" and determine your bootup drive identifier, e.g. /dev/disk0
+   1. Start `Disk Utility` and determine your bootup drive identifier, e.g. `/dev/disk0`
 
-   2. Open a terminal prompt and type "_diskutil mount /dev/disk0s1_", this should mount the EFI folder
+   2. Open a terminal prompt and type `diskutil mount /dev/disk0s1`, this should mount the EFI folder
 
-   3. Use the downloaded default Clover setup and extract it to "_/Volumes/EFI/EFI/CLOVER_"
+   3. Use the downloaded default Clover setup and extract it to `/Volumes/EFI/EFI/CLOVER`
 
    4. Add the following kexts to the Clover kexts/Other folder:
 
