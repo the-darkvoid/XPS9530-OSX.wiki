@@ -15,8 +15,8 @@ Take the following steps:
 5. Download [iasl](https://dl.dropboxusercontent.com/u/13972199/XPS-9530/DSDT/iasl) and execute `iasl -da ˜/Documents/DSDT`.
 
 6. Download [Maciasl](http://sourceforge.net/projects/maciasl/) and add the following patch sources:
-   * http://raw.github.com/RehabMan/Laptop-DSDT-Patch/master
-   * https://dl.dropboxusercontent.com/u/13972199/XPS-9530/DSDT/
+   * `http://raw.github.com/RehabMan/Laptop-DSDT-Patch/master`
+   * `https://dl.dropboxusercontent.com/u/13972199/XPS-9530/`
 
 7. Apply the following patches to DSDT.dsl:
 
@@ -35,6 +35,7 @@ Take the following steps:
    * [7.09] Add MCHC
    * [7.11] Fix _WAK Arg0 v2
    * [7.14] Add IMEI
+   * Audio HDEF
 
 8. Apply the following patches to SSDT-9.dsl:
 
@@ -44,7 +45,7 @@ Take the following steps:
 9. Apply the following patches to SSDT-11.dsl:
 
    * [2.12] Rename GFX0 to IGPU
-   * [2.05] Haswell HD4400/HD4600/HD5000 (Modified)
+   * Intel HD 4600
    * [2.11] Brightness fix (Haswell)
 
 10. Apply the following patches to SSDT-12.dsl:
@@ -56,3 +57,7 @@ Take the following steps:
    * Remove invalid operands
    * [2.12] Rename GFX0 to IGPU
    * Disable Nvidia card (Non-operational in OS X)
+
+12. Compile DSDT.dsl and all the SSDT*.dsl files, place the resulting *.aml files in /Volumes/EFI/CLOVER/ACPI/patched
+
+13. Reboot
