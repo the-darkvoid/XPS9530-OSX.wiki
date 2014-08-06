@@ -1,9 +1,9 @@
-## OS X Mavericks on Dell XPS 15 (9530)
+### OS X Mavericks on Dell XPS 15 (9530)
 
 The Dell XPS 15 (9530) is a MacBook Pro look-a-like laptop with a QHD+ touchscreen.
 As such it is a very suitable laptop to be used as a Hackbook (Hackintosh).
 
-### Specifications
+##### Specifications
 
 The Dell XPS 15 (9530) comes with the following specifications:
 
@@ -14,7 +14,7 @@ The Dell XPS 15 (9530) comes with the following specifications:
   * Realtek ALC668 audio codec
   * Intel AC-7260 wifi (PCI-express) and bluetooth (USB) M2 (NGFF)
 
-### Current Status
+##### Current Status
 
 Currently the following is working properly on the Dell XPS 15 (9530) BIOS A05 with OS X Mavericks (10.9.4).
 
@@ -39,7 +39,7 @@ The following things are not working yet:
   * Intel AC-7260 wifi, this card has no existing drivers on OS X and cannot be supported.
     The card can be swapped for a Broadcom BCM94352Z which works on OS X for both Wifi and Bluetooth
 
-### Guide
+##### Guide
 
 The guide is separated in several chapters which cover different areas of functionality:
 
