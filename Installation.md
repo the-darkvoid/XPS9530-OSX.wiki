@@ -4,33 +4,33 @@ In order to prepare a bootable installation USB you will need to use a Macintosh
 
 ###### Execute the following steps on the Mac:
 
-  1. Download "_Install OS X Mavericks.app_" from the application store
+  1. Download `Install OS X Mavericks.app` from the application store
 
-  2. Open the context menu of "_Install OS X Mavericks.app_" and select "_Show Package Contents_"
+  2. Open the context menu of `Install OS X Mavericks.app` and select `Show Package Contents`
 
-  3. Navigate to "_Contents_" -> "_SharedSupport_" and mount "_InstallESD.dmg_"
+  3. Navigate to `Contents` -> `SharedSupport` and mount `InstallESD.dmg`
 
-  4. Open a terminal window and type "_cd /Volumes/OS\ X\ Install\ ESD_"
+  4. Open a terminal window and type `cd /Volumes/OS\ X\ Install\ ESD`
 
-  5. Once in the "OS X Install ESD" directory, type "_open BaseSystem.dmg_" in order to mount the base system image.
+  5. Once in the `OS X Install ESD` directory, type `open BaseSystem.dmg` in order to mount the base system image.
 
-  6. Using "_Disk Utility_" format a 8GB or larger USB drive with GUID partition (Select this in options)
+  6. Using `Disk Utility` format a 8GB or larger USB drive with GUID partition (Select this in options)
 
-  7. Restore the mounted "_BaseSystem.dmg_" onto the formatted USB drive
+  7. Restore the mounted `BaseSystem.dmg` onto the formatted USB drive
 
-  8. Delete the "_Packages_" symbolic link in "_/Volumes/OS X Base System/System/Library/Installation_"
+  8. Delete the `Packages` symbolic link in `/Volumes/OS X Base System/System/Library/Installation`
 
-  9. Copy "_Packages_" folder from "_OS X Install ESD_" to "_/Volumes/OS X Base System/System/Library/Installation_"
+  9. Copy `Packages` folder from `OS X Install ESD` to `/Volumes/OS X Base System/System/Library/Installation`
 
-  10. Copy "_BaseSystem.chunklist_" and "_BaseSystem.dmg_" (both hidden files so use Terminal) into "_/Volumes/OS X Base System_"
+  10. Copy `BaseSystem.chunklist` and `BaseSystem.dmg` (both hidden files so use Terminal) into `/Volumes/OS X Base System`
 
   11. Retrieve the disk identifier of the USB stick by clicking the Info button in disk utility.
-      The result will show something like "_/dev/disk2_".
+      The result will show something like `/dev/disk2`.
 
-  12. In Terminal type "_diskutil mount /dev/disk2s1_" (replace the disk identifier with your own).
+  12. In Terminal type `diskutil mount /dev/disk2s1` (replace the disk identifier with your own).
       This will mount the EFI volume in Finder
 
-  13. Extract the default Clover setup into the EFI folder. You should now have a "_/Volumes/EFI/CLOVER_" folder.
+  13. Extract the default Clover setup into the EFI folder. You should now have a `/Volumes/EFI/CLOVER` folder.
 
   14. Unmount the USB
 
@@ -41,15 +41,15 @@ In order to prepare a bootable installation USB you will need to use a Macintosh
 
   2. Restart the laptop and use F12 to boot from the newly created boot stick
 
-  2. Clover will display, select to boot from "OS X Mavericks Installation"
+  2. Clover will display, select to boot from `OS X Mavericks Installation`
 
   3. OS X Mavericks installation will now start, be aware that it takes quite some time for the GUI to show up.
 
   4. Press spacebar to close the Bluetooth assistant wizard if it pops up.
 
-  5. Open "Disk Utility" from the "Utilities" menu and prepare your destination drive (either internal or USB) for installation.
+  5. Open `Disk Utility` from the `Utilities` menu and prepare your destination drive (either internal or USB) for installation.
 
-  6. Format the drive using GUID partioning as we will be using Clover EFI
+  6. Format the drive using GUID partitioning as we will be using Clover EFI
 
      _Note that if you have the mid-tier model and replaced the 32GB mSATA SSD with something larger you can create a raid 0 (Striped RAID) with 128KB block size._
 
