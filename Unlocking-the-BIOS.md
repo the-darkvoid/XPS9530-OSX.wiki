@@ -19,27 +19,28 @@ _Do the following steps at your own risk._
 
   4. Download [UEFITool](http://forums.mydigitallife.info/threads/48979-UEFITool-UEFI-firmware-image-viewer-and-editor) by CodeRush
 
-  5. Open the dumped bios and scroll down until you find "Setup" in the module column
+  5. Open the dumped bios and scroll down until you find `Setup` in the module column
 
-  6. Right click on the "Compressed Section" just below the "DXE Dependency Section", and select "Extract body as", save this as "setup.bin" (474,524 bytes in size)
+  6. Right click on the `Compressed Section` just below the `DXE Dependency Section`, and select `Extract body as`, save this as `setup.bin` (474,524 bytes in size)
 
-  7. Next open setup.bin in a hex editor and search for "01 01 00 01 01 01", note that there will be only one match.
+  7. Next open `setup.bin` in a hex editor and search for `01 01 00 01 01 01`, note that there will be only one match.
 
   8. Update this to 01 01 01 01 01 01 01 01 01 01 01 (11 times 01), which will enable all menus.
 
-  9. Save this to "setup_patched.bin"
+  9. Save this to `setup_patched.bin`
 
-  10. Back in UEFITool right-click the section you just extracted and select "Replace body" and select "setup_patched.bin" for replacement.
+  10. Back in UEFITool right-click the section you just extracted and select `Replace body` and select `setup_patched.bin` for replacement.
 
-  11. Save the resulting ROM file to "bios_patched.bin"
+  11. Save the resulting ROM file to `bios_patched.bin`
 
-  12. Open a command prompt with administrative rights and execute: "afuwinx64 bios_patched.bin /GAN"
+  12. Open a command prompt with administrative rights and execute: `afuwinx64 bios_patched.bin /GAN`
 
   13. After rebooting enter the BIOS with F2, and see the new menu structure.
 
-  14. Navigate to "Advanced" -> "CPU Configuration" -> "CFG Lock" and update this to "Disabled".
+  14. Navigate to `Advanced` -> `CPU Configuration` -> `CFG Lock` and update this to `Disabled`.
       This will unlock MSR02 for OS X XPCM power management.
-  15. Navigate to "Chipset" -> "System Agent (SA) Configuration" -> "Graphics Configuration" -> "DVMT Pre-  Allocated" and update this to "128M".
+
+  15. Navigate to `Chipset` -> `System Agent (SA) Configuration` -> `Graphics Configuration` -> `DVMT Pre-  Allocated` and update this to `128M`.
       This will allow OS X enough memory to drive the 3200x1800 display at full resolution.
 
 Credits for this procedure to JRandomHacker (http://forums.mydigitallife.info/threads/54523-TUTORIAL-AMI-Aptio-UEFI-Advanced-Menu-Unlock-Bonus-MSR-unlock)
