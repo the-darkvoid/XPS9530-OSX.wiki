@@ -47,4 +47,12 @@ In order to prepare a bootable installation USB you will need to use a Macintosh
 
   4. Press spacebar to close the Bluetooth assistant wizard if it pops up.
 
-  5. Follow the installation steps as normal
+  5. Open "Disk Utility" from the "Utilities" menu and prepare your destination drive (either internal or USB) for installation.
+
+  6. Format the drive using GUID partioning as we will be using Clover EFI
+     _Note that if you have the mid-tier model and replaced the 32GB mSATA SSD with something larger you can create a raid 0 (Striped RAID) with 128KB block size._
+
+  7. Continue the OS X installation as normal. 
+     Once it prompts to restart, press F12 again to boot from the USB installer stick, your newly installed OS X should now show up in the selection menu
+Boot into the new OS X installation, note that it can take quite some time after the bluetooth controller message for the desktop to show. 
+     This is because there is no acceleration activated yet and it will enter non-accelerated VESA graphics mode.
