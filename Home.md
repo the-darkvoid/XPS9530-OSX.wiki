@@ -44,7 +44,7 @@ The following things are not working yet:
 The guide is separated in several chapters which cover different areas of functionality:
 
   1. [Installation Initial](installation)
-  2. Unlocking the Dell BIOS
+  2. [Unlocking the Dell BIOS](Unlocking the BIOS)
   3. Intel HD 4600 graphics with QE/CI
   4. DSDT patching
   5. Realtek ALC668 audio codec
