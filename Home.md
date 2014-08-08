@@ -45,7 +45,7 @@ The guide is separated in several chapters which cover different areas of functi
 
   1. [Installation Initial](installation)
   2. [Unlocking the Dell BIOS](Unlocking the BIOS)
-  3. Intel HD 4600 graphics with QE/CI
+  3. [Intel HD 4600 graphics with QE/CI](Intel HD 4600 graphics (QHD )
   4. DSDT patching
   5. Realtek ALC668 audio codec
   6. BCM94352Z Wifi and Bluetooth
