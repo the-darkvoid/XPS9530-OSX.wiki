@@ -43,7 +43,7 @@ The following things are not working yet:
 
 The guide is separated in several chapters which cover different areas of functionality:
 
-  1. [[Installation Initial installation]]
+  1. [[installation Installation Initial]]
   2. Unlocking the Dell BIOS
   3. Intel HD 4600 graphics with QE/CI
   4. DSDT patching
