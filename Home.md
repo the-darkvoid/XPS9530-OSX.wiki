@@ -3,6 +3,11 @@
 The Dell XPS 15 (9530) is a MacBook Pro look-a-like laptop with a QHD+ touchscreen.
 As such it is a very suitable laptop to be used as a Hackbook (Hackintosh).
 
+##### Changes
+
+  * Now running on OS X Mavericks 10.9.5
+  * BIOS updated to A06
+
 ##### Specifications
 
 The Dell XPS 15 (9530) comes with the following specifications:
@@ -16,7 +21,7 @@ The Dell XPS 15 (9530) comes with the following specifications:
 
 ##### Current Status
 
-Currently the following is working properly on the Dell XPS 15 (9530) BIOS A05 with OS X Mavericks (10.9.4).
+Currently the following is working properly on the Dell XPS 15 (9530) BIOS A06 with OS X Mavericks (10.9.5).
 
   * Intel HD 4600 graphics with full QE/CI on 3200x1800 QHD+ display
   * Full speed USB 3 ports through [GenericUSBXHCI](https://github.com/RehabMan/OS-X-Generic-USB3)
