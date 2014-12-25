@@ -27,6 +27,7 @@ _Do the following steps at your own risk._
   8. Update this to `01 01 00 01 01 01 01 01 01 01`, which will unlock all relevant menus.
 
   9. Save this to `setup_patched.bin`
+
      *For BIOS A06, the MD5 of the modified setup section is `7942fe152d8b0c05baf0a9fa88c551a1`*
 
   10. Go back to UEFITool and right-click the section you just extracted and select `Replace body` and select `setup_patched.bin` for replacement.
@@ -34,7 +35,8 @@ _Do the following steps at your own risk._
   11. Save the resulting ROM file to `bios_patched.bin`
 
   12. Open a command prompt with administrative rights and execute: `afuwinx64 bios_patched.bin /GAN`
-      _Note /GAN is an undocumented switch allowing to flash unsigned firmwares_
+
+      *Note /GAN is an undocumented switch allowing to flash unsigned firmwares*
 
   13. After rebooting enter the BIOS with `F2` and see the new menu structure.
 
