@@ -1,0 +1,7 @@
+  * [Dell XPS 9530](Home)
+    * [Unlocking the BIOS](Unlocking the BIOS)
+    * [BIOS Configuration](BIOS Configuration)
+    * [Installation](Installation)
+    * [Installing Clover](Installing Clover)
+    * [DSDT Patching](DSDT Patching)
+    * [Intel HD 4600 graphics (QHD+)](Intel HD 4600 graphics (QHD+))
