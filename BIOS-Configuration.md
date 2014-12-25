@@ -22,7 +22,8 @@ Note that these settings affect the DSDT/SSDT tables, and are required to be con
         _Only if replacing HDD with SSD_
 
     * SATA ODD
-      * SATA Device Type: `Solid State Drive` 
+      * SATA Device Type: `Solid State Drive`
+
         _Only if replacing HDD with SSD_
 
   * USB Configuration
