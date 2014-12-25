@@ -18,23 +18,24 @@ _Do the following steps at your own risk._
 
   4. Download [UEFITool](https://github.com/LongSoft/UEFITool/releases) by CodeRush
 
-  5. Open the dumped bios and scroll down until you find `Setup` in the module column
+  5. Open the dumped bios, expand the sections one-by-one and scroll down until you find `Setup` in the `Text` column
 
-  6. Right click on the `Compressed Section` just below the `DXE Dependency Section`, and select `Extract body as`, save this as `setup.bin` (474,524 bytes in size)
+  6. Right click on the `Compressed Section` just below the `DXE Dependency Section`, and select `Extract body`, save this as `setup.bin` (474,524 bytes in size)
 
-  7. Next open `setup.bin` in a hex editor and search for `01 01 00 01 01 01`, note that there will be only one match.
+  7. Next open `setup.bin` in a hex editor and search for `01 01 00 01 01 01 01 00 00 00`, note that there will be only one match.
 
-  8. Update this to 01 01 01 01 01 01 01 01 01 01 01 (11 times 01), which will enable all menus.
+  8. Update this to `01 01 00 01 01 01 01 01 01 01`, which will unlock all relevant menus.
 
   9. Save this to `setup_patched.bin`
 
-  10. Back in UEFITool right-click the section you just extracted and select `Replace body` and select `setup_patched.bin` for replacement.
+  10. Go back to UEFITool and right-click the section you just extracted and select `Replace body` and select `setup_patched.bin` for replacement.
 
   11. Save the resulting ROM file to `bios_patched.bin`
 
   12. Open a command prompt with administrative rights and execute: `afuwinx64 bios_patched.bin /GAN`
+      _Note /GAN is an undocumented switch allowing to flash unsigned firmwares_
 
-  13. After rebooting enter the BIOS with F2, and see the new menu structure.
+  13. After rebooting enter the BIOS with `F2` and see the new menu structure.
 
   14. Now that the BIOS is unlocked, follow the steps in [Configuring the BIOS for OS X](BIOS Configuration).
 
