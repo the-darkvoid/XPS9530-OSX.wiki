@@ -53,4 +53,4 @@ The guide is separated in several chapters which cover different areas of functi
   4. [DSDT patching](DSDT Patching)
   5. [Intel HD 4600 graphics with QE/CI](Intel HD 4600 graphics (QHD ))
   6. Realtek ALC668 audio codec
-  7. BCM94352Z Wifi and Bluetooth
+  7. BCM94352Z M.2 Combo NGFF for WiFi and Bluetooth
