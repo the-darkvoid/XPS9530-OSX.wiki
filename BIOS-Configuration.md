@@ -39,7 +39,7 @@ Note that these settings affect the DSDT/SSDT tables, and are required to be con
         * BTCG: `Enabled`
         * USB Ports Per-Port Disable Control: `Disabled`
 
-    * PCH LAN Controller: Disabled
+    * PCH LAN Controller: `Disabled`
 
   * System Agent (SA) Configuration
     * Graphics Configuration
