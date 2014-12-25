@@ -1,6 +1,6 @@
 ### OS X Yosemite the on Dell XPS 15 (9530)
 
-The [Dell XPS 15 (9530)[(http://www.dell.com/us/p/xps-15-9530/pd) is a MacBook Pro look-a-like laptop with a QHD+ touchscreen.
+The [Dell XPS 15 (9530)](http://www.dell.com/us/p/xps-15-9530/pd) is a MacBook Pro look-a-like laptop with a QHD+ touchscreen.
 As such it is a very suitable laptop to be used as a Hackbook (Hackintosh).
 
 ##### Changes
@@ -49,7 +49,7 @@ The guide is separated in several chapters which cover different areas of functi
 
   1. [Installation Initial](installation)
   2. [Unlocking the Dell BIOS](Unlocking the BIOS)
-  3. [Configuration the BIOS](BIOS Configuration)
+  3. [Configuring the BIOS got OS X](BIOS Configuration)
   4. [DSDT patching](DSDT Patching)
   5. [Intel HD 4600 graphics with QE/CI](Intel HD 4600 graphics (QHD ))
   6. Realtek ALC668 audio codec
