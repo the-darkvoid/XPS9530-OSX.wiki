@@ -10,14 +10,14 @@ Additional bonus is though that the MSR 0x02 register can also be unlocked throu
 _Unlocking the Bios is at your own risk and can brick your entire laptop permanently!_
 _Do the following steps at your own risk._
 
-  1. Ensure you are updated to the latest bios (Currently Rev. A05)
+  1. Ensure you are updated to the latest bios (Currently Rev. A06)
 (http://www.dell.com/support/home/us/en/555/product-support/product/xps-15-9530/drivers)
 
-  2. Download the [AMI Flash Utility](http://www.ami.com/Support/amibiossupport/) (AFIWin 4.xx link on the page)
+  2. Download the [AMI Flash Utility](http://www.ami.com/download-license-agreement/?DownloadFile=AMIBIOS_and_Aptio_AMI_Firmware_Update_Utility.zip)
 
   3. Use AFUWin64 to save your current bios to a ROM file
 
-  4. Download [UEFITool](http://forums.mydigitallife.info/threads/48979-UEFITool-UEFI-firmware-image-viewer-and-editor) by CodeRush
+  4. Download [UEFITool](https://github.com/LongSoft/UEFITool/releases) by CodeRush
 
   5. Open the dumped bios and scroll down until you find `Setup` in the module column
 
@@ -37,10 +37,6 @@ _Do the following steps at your own risk._
 
   13. After rebooting enter the BIOS with F2, and see the new menu structure.
 
-  14. Navigate to `Advanced` -> `CPU Configuration` -> `CFG Lock` and update this to `Disabled`.
-      This will unlock MSR02 for OS X XPCM power management.
-
-  15. Navigate to `Chipset` -> `System Agent (SA) Configuration` -> `Graphics Configuration` -> `DVMT Pre-  Allocated` and update this to `128M`.
-      This will allow OS X enough memory to drive the 3200x1800 display at full resolution.
+  14. Now that the BIOS is unlocked, follow the steps in [Configuring the BIOS for OS X](BIOS Configuration).
 
 Credits for this procedure to JRandomHacker (http://forums.mydigitallife.info/threads/54523-TUTORIAL-AMI-Aptio-UEFI-Advanced-Menu-Unlock-Bonus-MSR-unlock)
