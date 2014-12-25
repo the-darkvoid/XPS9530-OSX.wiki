@@ -49,7 +49,7 @@ The guide is separated in several chapters which cover different areas of functi
 
   1. [Installation Initial](installation)
   2. [Unlocking the Dell BIOS](Unlocking the BIOS)
-  3. [Configuring the BIOS got OS X](BIOS Configuration)
+  3. [Configuring the BIOS for OS X](BIOS Configuration)
   4. [DSDT patching](DSDT Patching)
   5. [Intel HD 4600 graphics with QE/CI](Intel HD 4600 graphics (QHD ))
   6. Realtek ALC668 audio codec
