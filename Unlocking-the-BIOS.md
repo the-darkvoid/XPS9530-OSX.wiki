@@ -10,8 +10,7 @@ Additional bonus is though that the MSR 0x02 register can also be unlocked throu
 _Unlocking the Bios is at your own risk and can brick your entire laptop permanently!_
 _Do the following steps at your own risk._
 
-  1. Ensure you are updated to the latest bios (Currently Rev. A06)
-(http://www.dell.com/support/home/us/en/555/product-support/product/xps-15-9530/drivers)
+  1. Ensure you are updated to the [latest bios](http://www.dell.com/support/home/us/en/555/product-support/product/xps-15-9530/drivers) (Currently Rev. A06)
 
   2. Download the [AMI Flash Utility](http://www.ami.com/download-license-agreement/?DownloadFile=AMIBIOS_and_Aptio_AMI_Firmware_Update_Utility.zip)
 
