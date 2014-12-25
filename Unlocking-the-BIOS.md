@@ -14,7 +14,7 @@ _Do the following steps at your own risk._
 
   2. Download the [AMI Flash Utility](http://www.ami.com/download-license-agreement/?DownloadFile=AMIBIOS_and_Aptio_AMI_Firmware_Update_Utility.zip)
 
-  3. Use AFUWin64 to save your current bios to a ROM file
+  3. Use AFUWin64, located in "Aptio\afuwin\64\afuwin.zip" to save your current bios to a ROM file
 
   4. Download [UEFITool](https://github.com/LongSoft/UEFITool/releases) by CodeRush
 
