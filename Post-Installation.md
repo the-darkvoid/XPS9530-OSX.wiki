@@ -42,9 +42,6 @@ In a terminal navigate to the unpacked XPS9530 git data and execute the followin
   * `./XPS9530.sh --patch-hda`
   * `open ./tools/Kext\ Utility.app`
  
-For reference a sample terminal session is recorded here:
-http://showterm.io/05d95b322fb430b449bb1 
-
 ###### Install Clover on target volume
 Now install Clover using the Clover installer, with the following options:
   * Install for UEFI booting only
