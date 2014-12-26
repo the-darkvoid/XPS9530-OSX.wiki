@@ -14,7 +14,7 @@ Before selecting to boot Yosemite from Clover, press `F4` to dump the BIOS ACPI 
 Use `diskutil list` to obtain a list of available drives in the system.
 Locate the USB drive you booted from in the list and mount its EFI folder.
 
-If the USB disk is `/dev/disk3`, type `diskutil mount /dev/disk3s1`.
+If for example the USB disk is `/dev/disk3`, type `diskutil mount /dev/disk3s1`.
 Copy the dumped ACPI tables from Clover to the downloaded XPS9530 folder.
 For example:
 `cp /Volumes/EFI/EFI/CLOVER/ACPI/origin/*.aml ~/Documents/XPS9530/DSDT/raw`
