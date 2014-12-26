@@ -1,16 +1,20 @@
 #### Post-Installation
 
+
+###### Preparation
 Prepare to have the following files available on a USB stick:
 
   * Unzipped copy of the [latest git master](https://github.com/robvanoostenrijk/XPS9530-OSX/archive/master.zip)
   * Latest [Clover EFI installation](http://sourceforge.net/projects/cloverefiboot/)
   * Latest [Command-line Developer Tools](https://developer.apple.com/downloads/index.action), currently "Command Line Tools (OS X 10.10) for Xcode - Xcode 6.1.1"
 
+###### Dump ACPI tables
 Next boot into the newly installed OS X Yosemite using the existing Clover bootloader on the installation USB.
 Before selecting to boot Yosemite from Clover, press `F4` to dump the BIOS ACPI tables.
 
 *Note that from the login screen it might take a while get to the desktop, due to GPU acceleration not being active*
 
+###### Copy dumped ACPI tables
 Use `diskutil list` to obtain a list of available drives in the system.
 Locate the USB drive you booted from in the list and mount its EFI folder.
 
