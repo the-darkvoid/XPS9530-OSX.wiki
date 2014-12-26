@@ -4,7 +4,7 @@
 ###### Preparation
 Prepare to have the following files available on a USB stick:
 
-  * Unzipped copy of the [latest git master](https://github.com/robvanoostenrijk/XPS9530-OSX/archive/master.zip)
+  * Git clone of XPS9530-OSX, create one with `git clone https://github.com/robvanoostenrijk/XPS9530-OSX.git`
   * Latest [Clover EFI installation](http://sourceforge.net/projects/cloverefiboot/)
   * Latest [Command-line Developer Tools](https://developer.apple.com/downloads/index.action), currently "Command Line Tools (OS X 10.10) for Xcode - Xcode 6.1.1"
 
