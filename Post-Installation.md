@@ -29,6 +29,7 @@ Unmount the EFI folder when done, `disktil unmount /Volumes/EFI`.
 
 Next install the "Command-Line developer tools", these are required for code-signing.
 
+###### Patch DSDT & System Files
 In a terminal navigate to the unpacked XPS9530 git data and execute the following:
 
   * `./XPS9530.sh --update`
@@ -42,6 +43,7 @@ In a terminal navigate to the unpacked XPS9530 git data and execute the followin
 For reference a sample terminal session is recorded here:
 http://showterm.io/05d95b322fb430b449bb1 
 
+###### Install Clover on target volume
 Now install Clover using the Clover installer, with the following options:
   * Install for UEFI booting only
   * Install Clover in the ESP
