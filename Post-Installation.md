@@ -39,6 +39,8 @@ In a terminal navigate to the unpacked XPS9530 git data and execute the followin
   * `./XPS9530.sh --compile-dsdt`
   * `./XPS9530.sh --patch-iokit`
   * `./XPS9530.sh --patch-opencl`
+  * `./XPS9530.sh --patch-hda`
+  * `open ./tools/Kext\ Utility.app`
  
 For reference a sample terminal session is recorded here:
 http://showterm.io/05d95b322fb430b449bb1 
