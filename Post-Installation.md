@@ -35,10 +35,8 @@ In a terminal navigate to the unpacked XPS9530 git data and execute the followin
   * `./XPS9530.sh --update`
   * `./XPS9530.sh --decompile-dsdt`
   * `./XPS9530.sh --patch-dsdt`
-  * `./XPS9530.sh --patch-wifi` *Optional, only if BCM94352Z is installed*
   * `./XPS9530.sh --compile-dsdt`
   * `./XPS9530.sh --patch-iokit`
-  * `./XPS9530.sh --patch-opencl`
   * `./XPS9530.sh --patch-hda`
   * `open ./tools/Kext\ Utility.app`
  
