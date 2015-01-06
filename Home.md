@@ -47,10 +47,7 @@ The following things are not working yet:
 
 The guide is separated in several chapters which cover different areas of functionality:
 
-  1. [Installation Initial](installation)
-  2. [Unlocking the Dell BIOS](Unlocking the BIOS)
-  3. [Configuring the BIOS for OS X](BIOS Configuration)
-  4. [DSDT patching](DSDT Patching)
-  5. [Intel HD 4600 graphics with QE/CI](Intel HD 4600 graphics (QHD ))
-  6. Realtek ALC668 audio codec
-  7. BCM94352Z M.2 Combo NGFF for WiFi and Bluetooth
+  1. [Unlocking the BIOS](Unlocking%20the%20BIOS)
+  2. [BIOS configuration](BIOS%20Configuration)
+  3. [OS X Installation](Installation)
+  4. [Post Installation](Post%20Installation)
