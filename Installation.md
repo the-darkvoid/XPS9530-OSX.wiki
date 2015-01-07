@@ -14,12 +14,13 @@ Use the config.plist from Rehabman's repository located at:
 https://github.com/RehabMan/OS-X-Clover-Laptop-Config/blob/master/config_HD4600.plist
 
 Edit the config.plist to disable Intel injection so that the installer runs in VESA mode:
-
-    <dict>
-        <key>ATI</key>
-        <false/>
-        <key>Intel</key>
-        <false/>
-        <key>NVidia</key>
-        <false/>
-    </dict>
+```XML
+<dict>
+    <key>ATI</key>
+    <false/>
+    <key>Intel</key>
+    <false/>
+    <key>NVidia</key>
+    <false/>
+</dict>
+```
